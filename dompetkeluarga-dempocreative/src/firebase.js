@@ -10,12 +10,13 @@ import {
 // 1. Anda bisa mengisi konfigurasi Firebase langsung di sini ATAU lewat file .env
 //    ATAU langsung tempel di layar Setup saat pertama kali membuka aplikasi!
 const DEFAULT_CONFIG = {
-  apiKey: import.meta.env.VITE_FIREBASE_API_KEY || '',
-  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN || '',
-  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID || '',
-  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET || '',
-  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID || '',
-  appId: import.meta.env.VITE_FIREBASE_APP_ID || '',
+apiKey: "AIzaSyC8r0lbfWc6VNkVWOKGVUfA_q3HhahgT6Y",
+  authDomain: "dompet-keluarga-a98ea.firebaseapp.com",
+  projectId: "dompet-keluarga-a98ea",
+  storageBucket: "dompet-keluarga-a98ea.firebasestorage.app",
+  messagingSenderId: "425358413770",
+  appId: "1:425358413770:web:52730d8efd26d99a628933",
+  measurementId: "G-PXHBVEXXLC",
 };
 
 const STORAGE_KEY = 'dk_dempocreative_firebase_cfg';
