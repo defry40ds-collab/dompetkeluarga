@@ -1,0 +1,18 @@
+{
+  "name": "DompetKeluarga \u2014 by dempocreative",
+  "short_name": "DompetKeluarga",
+  "description": "Aplikasi pengelola keuangan keluarga real-time untuk pasangan oleh dempocreative.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B192C",
+  "theme_color": "#0B192C",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
