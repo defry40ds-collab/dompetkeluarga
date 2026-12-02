@@ -1,5 +1,5 @@
-const CACHE_NAME = 'dompetkeluarga-v4-dempocreative';
-const ASSETS_TO_CACHE = ['/', '/index.html', '/manifest.json', '/icon.svg'];
+const CACHE_NAME = 'dompetkeluarga-v4.2-dempocreative';
+const ASSETS_TO_CACHE = ['/', '/index.html', '/manifest.json', '/icon-192.png', '/icon-512.png'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
